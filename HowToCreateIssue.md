@@ -1,4 +1,6 @@
 # Issue の作成方法
+
+※ issue の作成には [gihub account の作成が必要です](https://github.co.jp/)
 * [github のレポジトリ](https://github.com/6f-fiber-group-projects)に移動
 * general のレポジトリを選択
 
