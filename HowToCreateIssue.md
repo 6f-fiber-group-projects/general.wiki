@@ -17,4 +17,4 @@
   * project から 6fg-fiber-group-projects を選択
   * submit issue
 
-  ![4](https://github.com/6f-fiber-group-projects/general/wiki/img/issue/3.png)
+  ![4](https://github.com/6f-fiber-group-projects/general/wiki/img/issue/4.png)
