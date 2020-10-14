@@ -1,1 +1,4 @@
-Welcome to the general wiki!
+# 実験装置予約アプリ
+
+* [利用可能ブラウザ](https://github.com/6f-fiber-group-projects/general/wiki/AvailableBrowsers)
+* [使用前の設定](https://github.com/6f-fiber-group-projects/general/wiki/PreRequired)
